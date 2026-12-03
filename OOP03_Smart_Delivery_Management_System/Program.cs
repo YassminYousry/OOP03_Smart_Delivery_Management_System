@@ -31,7 +31,32 @@
              */
             #endregion
 
+            #region Q02_a
+            /*
+             The sealed keyword is used to prevent a class from being inherited by other classes. Once a class is declared as sealed, no class can derive from it. And it protects the implementation from being modified by derived classes.
+             */
+            #endregion
 
+            #region Q02_b
+            /*
+             * Sealed Class
+              - Prevents the entire class from being inherited.
+              - Applied to a class.
+              - No class can derive from it.
+
+             * Sealed Method
+              - Prevents a specific overridden method from being overridden again.
+              - Applied to a method in a derived class.
+              - The class can still be inherited, but the sealed method cannot be overridden further.
+             */
+            #endregion
+
+            #region Q02_c
+            /*
+             - No, a sealed method cannot be overridden.
+             - A method marked with the sealed keyword indicates that it is the final implementation of that method in the inheritance hierarchy. This prevents any further derived classes from changing its behavior.
+             */
+            #endregion
         }
     }
 }
