@@ -65,6 +65,13 @@ namespace Smart_Delivery_Managment_System
             Console.WriteLine($"Customs Fee: {CustomsFee}");
             Console.WriteLine($"Estimated Cost: {EstimatedCost}");
         }
+
+        public virtual void GenerateCustomsReport()
+        {
+            Console.WriteLine("=== Customs Report ===");
+            Console.WriteLine($"Destination Country: {DestinationCountry}");
+            Console.WriteLine($"Customs Fee: {CustomsFee}");
+        }
         #endregion
     }
 }
