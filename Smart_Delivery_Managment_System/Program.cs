@@ -6,7 +6,7 @@ namespace Smart_Delivery_Managment_System
         static void Main(string[] args)
         {
             #region Create a Driver (a)
-            Driver driver = new Driver("Ahmed Yousry","01512345678");
+            Driver driver = new Driver("Ahmed Yousry", "01512345678");
             #endregion
 
             #region Create Delivery Center (b)
@@ -560,51 +560,17 @@ namespace Smart_Delivery_Managment_System
 
             #endregion
 
-            #region Search for a shipment using the existing tracking code indexer (9)
+            #region Mixed Shipment Array (k)
 
-            Shipment foundShipment;
+            Shipment[] shipments ={center[0],center[1],center[2]};
 
-            while (true)
+            Console.WriteLine("\n--- Mixed Shipment Array ---");
+
+            foreach (Shipment everyShipment in shipments)
             {
-                Console.Write("\nEnter a tracking code to search: ");
-                string searchCode = Console.ReadLine()!;
-
-                foundShipment = center[searchCode];
-
-                if (foundShipment != null)
-                    break;
-
-                Console.WriteLine("Shipment not found. Please try again.");
+                everyShipment.PrintShipment();
+                Console.WriteLine();
             }
-
-            Console.WriteLine(
-                $"Shipment found: {foundShipment.TrackingCode} - {foundShipment.Description}");
-
-            #endregion
-
-            #region Remove one shipment using its tracking code (10)
-
-            Console.Write("\nEnter Tracking Code To Remove: ");
-            string removeCode = Console.ReadLine()!;
-
-            if (center.RemoveShipment(removeCode))
-            {
-                Console.WriteLine("Shipment Removed Successfully.");
-            }
-            else
-            {
-                Console.WriteLine("Shipment Not Found.");
-            }
-
-            #endregion
-
-            #region Print the Remaining Shipments (11)
-
-            Console.WriteLine("\n======================================");
-            Console.WriteLine("Remaining Shipments");
-            Console.WriteLine("======================================");
-
-            center.PrintAllShipments();
 
             #endregion
 
