@@ -160,7 +160,7 @@ namespace Smart_Delivery_Managment_System
                 DeliveryAddress address =
                     new DeliveryAddress(city, street, buildingNumber);
 
-                StandardShipment shipment =
+                StandardShipment standardShipment =
                     new StandardShipment(
                         trackingCode,
                         description,
@@ -168,7 +168,7 @@ namespace Smart_Delivery_Managment_System
                         deliveryFee,
                         address);
 
-                if (center.AddShipment(shipment))
+                if (center.AddShipment(standardShipment))
                     Console.WriteLine("Standard Shipment added successfully.");
                 else
                     Console.WriteLine("Delivery Center is full.");
@@ -327,7 +327,7 @@ namespace Smart_Delivery_Managment_System
                 DeliveryAddress address =
                     new DeliveryAddress(city, street, buildingNumber);
 
-                ExpressShipment shipment =
+                ExpressShipment expressShipment =
                     new ExpressShipment(
                         trackingCode,
                         description,
@@ -336,7 +336,7 @@ namespace Smart_Delivery_Managment_System
                         address,
                         extraFee);
 
-                if (center.AddShipment(shipment))
+                if (center.AddShipment(expressShipment))
                     Console.WriteLine("Express Shipment added successfully.");
                 else
                     Console.WriteLine("Delivery Center is full.");
@@ -505,7 +505,7 @@ namespace Smart_Delivery_Managment_System
                 DeliveryAddress address =
                     new DeliveryAddress(city, street, buildingNumber);
 
-                InternationalShipment shipment =
+                InternationalShipment InternationalShipment =
                     new InternationalShipment(
                         trackingCode,
                         description,
@@ -515,7 +515,7 @@ namespace Smart_Delivery_Managment_System
                         destinationCountry,
                         customsFee);
 
-                if (center.AddShipment(shipment))
+                if (center.AddShipment(InternationalShipment))
                     Console.WriteLine("International Shipment added successfully.");
                 else
                     Console.WriteLine("Delivery Center is full.");
