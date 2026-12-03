@@ -131,7 +131,7 @@ namespace Smart_Delivery_Managment_System
             DeliveryFee = newFee;
         }
 
-        public void PrintShipment()
+        public virtual void PrintShipment()
         {
             Console.WriteLine($"Tracking Code: {TrackingCode}");
             Console.WriteLine($"Description: {Description}");
@@ -140,6 +140,31 @@ namespace Smart_Delivery_Managment_System
             Console.WriteLine($"Estimated Cost: {EstimatedCost}");
             Console.WriteLine($"Destination: {Destination.GetFullAddress()}");
         }
+
+        #region Method Overloading 
+        public void UpdateWeight(decimal newWeight)
+        {
+            if (newWeight <= 0)
+                throw new ArgumentOutOfRangeException(nameof(newWeight),
+                    "Weight must be greater than 0.");
+
+            Weight = newWeight;
+        }
+
+        public void UpdateWeight(decimal shipmentWeight, decimal packingWeight)
+        {
+            if (shipmentWeight <= 0)
+                throw new ArgumentOutOfRangeException(nameof(shipmentWeight),
+                    "Shipment weight must be greater than 0.");
+
+            if (packingWeight < 0)
+                throw new ArgumentOutOfRangeException(nameof(packingWeight),
+                    "Packing weight cannot be negative.");
+
+            Weight = shipmentWeight + packingWeight;
+        }
+        #endregion
+
         #endregion
 
     }

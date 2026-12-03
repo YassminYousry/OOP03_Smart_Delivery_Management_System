@@ -10,6 +10,7 @@ namespace Smart_Delivery_Managment_System
         private Shipment[] shipments;
         private int count;
         private string centerName;
+        private Driver driver;
 
         #endregion
 
@@ -25,6 +26,11 @@ namespace Smart_Delivery_Managment_System
 
                 centerName = value;
             }
+        }
+        public Driver Driver
+        {
+            get { return driver; }
+            set { driver = value; }
         }
         #endregion
 

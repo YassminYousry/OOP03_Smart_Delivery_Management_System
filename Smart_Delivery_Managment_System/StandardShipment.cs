@@ -16,6 +16,14 @@ namespace Smart_Delivery_Managment_System
         }
         #endregion
 
+        #region Methods
+        public override void PrintShipment()
+        {
+            Console.WriteLine("=== Standard Shipment ===");
+            base.PrintShipment();
+        }
+        #endregion
+
     }
 
 }

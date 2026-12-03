@@ -45,6 +45,14 @@ namespace Smart_Delivery_Managment_System
                 return DeliveryFee + (Weight * 5) + ExtraFee;
             }
         }
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine("=== Express Shipment ===");
+            base.PrintShipment();
+            Console.WriteLine($"Extra Fee: {ExtraFee}");
+            Console.WriteLine($"Estimated Cost: {EstimatedCost}");
+        }
         #endregion
 
 

@@ -56,6 +56,15 @@ namespace Smart_Delivery_Managment_System
                 return DeliveryFee + (Weight * 5) + CustomsFee;
             }
         }
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine("=== International Shipment ===");
+            base.PrintShipment();
+            Console.WriteLine($"Destination Country: {DestinationCountry}");
+            Console.WriteLine($"Customs Fee: {CustomsFee}");
+            Console.WriteLine($"Estimated Cost: {EstimatedCost}");
+        }
         #endregion
     }
 }
