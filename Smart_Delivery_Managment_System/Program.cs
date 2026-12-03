@@ -527,12 +527,21 @@ namespace Smart_Delivery_Managment_System
             }
             #endregion
 
-            #region Print All Shipments (8)
+            #region Print All Shipments (h)
             Console.WriteLine("\n======================================");
             Console.WriteLine($"Delivery Center : {center.CenterName}");
             Console.WriteLine("======================================");
 
             center.PrintAllShipments();
+            #endregion
+
+            #region Print Using DeliveryHelper (i)
+
+            for (int i = 0; i < center.Count; i++)
+            {
+                DeliveryHelper.PrintShipmentDetails(center[i]);
+            }
+
             #endregion
 
             #region Search for a shipment using the existing tracking code indexer (9)

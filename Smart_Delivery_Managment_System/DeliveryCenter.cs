@@ -27,6 +27,8 @@ namespace Smart_Delivery_Managment_System
                 centerName = value;
             }
         }
+
+        public int Count { get { return count; } }
         public Driver Driver
         {
             get { return driver; }
