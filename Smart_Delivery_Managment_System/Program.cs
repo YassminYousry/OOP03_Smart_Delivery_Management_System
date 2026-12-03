@@ -544,6 +544,22 @@ namespace Smart_Delivery_Managment_System
 
             #endregion
 
+            #region Demonstrate both versions of UpdateWeight() (j)
+
+            Console.WriteLine("\n--- Demonstrating UpdateWeight() Overloading ---");
+
+            Shipment shipment = center[0];
+
+            Console.WriteLine($"Original Weight: {shipment.Weight}");
+
+            shipment.UpdateWeight(10);
+            Console.WriteLine($"Updated Weight(10): {shipment.Weight}");
+
+            shipment.UpdateWeight(10, 2);
+            Console.WriteLine($"Updated Weight After Packaging UpdateWeight(10, 2): {shipment.Weight}");
+
+            #endregion
+
             #region Search for a shipment using the existing tracking code indexer (9)
 
             Shipment foundShipment;
