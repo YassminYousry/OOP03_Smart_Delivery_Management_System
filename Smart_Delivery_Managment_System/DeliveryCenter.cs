@@ -142,10 +142,13 @@ namespace Smart_Delivery_Managment_System
                 return;
             }
 
-            for (int i = 0; i < count; i++)
+            foreach (var shipment in shipments)
             {
-                shipments[i].PrintShipment();
-                Console.WriteLine();
+                if (shipment != null)
+                {
+                    shipment.PrintShipment();
+                    Console.WriteLine();
+                }
             }
         }
 
